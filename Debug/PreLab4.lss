@@ -3,62 +3,62 @@ PreLab4.elf:     file format elf32-avr
 
 Sections:
 Idx Name          Size      VMA       LMA       File off  Algn
-  0 .data         00000000  00800100  00800100  0000033c  2**0
+  0 .data         0000000a  00800100  000003ac  00000440  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  1 .text         000002c8  00000000  00000000  00000074  2**1
+  1 .text         000003ac  00000000  00000000  00000094  2**1
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
-  2 .bss          00000004  00800100  00800100  0000033c  2**0
+  2 .bss          00000007  0080010a  0080010a  0000044a  2**0
                   ALLOC
-  3 .comment      00000030  00000000  00000000  0000033c  2**0
+  3 .comment      00000030  00000000  00000000  0000044a  2**0
                   CONTENTS, READONLY
-  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  0000036c  2**2
+  4 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  0000047c  2**2
                   CONTENTS, READONLY
-  5 .debug_aranges 00000058  00000000  00000000  000003ac  2**0
+  5 .debug_aranges 00000070  00000000  00000000  000004bc  2**0
                   CONTENTS, READONLY, DEBUGGING
-  6 .debug_info   0000087c  00000000  00000000  00000404  2**0
+  6 .debug_info   000009a0  00000000  00000000  0000052c  2**0
                   CONTENTS, READONLY, DEBUGGING
-  7 .debug_abbrev 000006b7  00000000  00000000  00000c80  2**0
+  7 .debug_abbrev 0000073d  00000000  00000000  00000ecc  2**0
                   CONTENTS, READONLY, DEBUGGING
-  8 .debug_line   0000040a  00000000  00000000  00001337  2**0
+  8 .debug_line   000004c0  00000000  00000000  00001609  2**0
                   CONTENTS, READONLY, DEBUGGING
-  9 .debug_frame  0000016c  00000000  00000000  00001744  2**2
+  9 .debug_frame  0000019c  00000000  00000000  00001acc  2**2
                   CONTENTS, READONLY, DEBUGGING
- 10 .debug_str    00000413  00000000  00000000  000018b0  2**0
+ 10 .debug_str    0000047c  00000000  00000000  00001c68  2**0
                   CONTENTS, READONLY, DEBUGGING
- 11 .debug_loc    000002f1  00000000  00000000  00001cc3  2**0
+ 11 .debug_loc    0000030f  00000000  00000000  000020e4  2**0
                   CONTENTS, READONLY, DEBUGGING
- 12 .debug_ranges 00000048  00000000  00000000  00001fb4  2**0
+ 12 .debug_ranges 00000060  00000000  00000000  000023f3  2**0
                   CONTENTS, READONLY, DEBUGGING
 
 Disassembly of section .text:
 
 00000000 <__vectors>:
    0:	0c 94 34 00 	jmp	0x68	; 0x68 <__ctors_end>
-   4:	0c 94 9d 00 	jmp	0x13a	; 0x13a <__vector_1>
-   8:	0c 94 d3 00 	jmp	0x1a6	; 0x1a6 <__vector_2>
-   c:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  10:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  14:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  18:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  1c:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  20:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  24:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  28:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  2c:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  30:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  34:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  38:	0c 94 0f 01 	jmp	0x21e	; 0x21e <__vector_14>
-  3c:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  40:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  44:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  48:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  4c:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  50:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  54:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  58:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  5c:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  60:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
-  64:	0c 94 46 00 	jmp	0x8c	; 0x8c <__bad_interrupt>
+   4:	0c 94 fb 00 	jmp	0x1f6	; 0x1f6 <__vector_1>
+   8:	0c 94 31 01 	jmp	0x262	; 0x262 <__vector_2>
+   c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  10:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  14:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  18:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  1c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  20:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  24:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  28:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  2c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  30:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  34:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  38:	0c 94 6d 01 	jmp	0x2da	; 0x2da <__vector_14>
+  3c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  40:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  44:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  48:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  4c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  50:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  54:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  58:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  5c:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  60:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
+  64:	0c 94 51 00 	jmp	0xa2	; 0xa2 <__bad_interrupt>
 
 00000068 <__ctors_end>:
   68:	11 24       	eor	r1, r1
@@ -68,416 +68,579 @@ Disassembly of section .text:
   70:	de bf       	out	0x3e, r29	; 62
   72:	cd bf       	out	0x3d, r28	; 61
 
-00000074 <__do_clear_bss>:
-  74:	21 e0       	ldi	r18, 0x01	; 1
+00000074 <__do_copy_data>:
+  74:	11 e0       	ldi	r17, 0x01	; 1
   76:	a0 e0       	ldi	r26, 0x00	; 0
   78:	b1 e0       	ldi	r27, 0x01	; 1
-  7a:	01 c0       	rjmp	.+2      	; 0x7e <.do_clear_bss_start>
+  7a:	ec ea       	ldi	r30, 0xAC	; 172
+  7c:	f3 e0       	ldi	r31, 0x03	; 3
+  7e:	02 c0       	rjmp	.+4      	; 0x84 <__do_copy_data+0x10>
+  80:	05 90       	lpm	r0, Z+
+  82:	0d 92       	st	X+, r0
+  84:	aa 30       	cpi	r26, 0x0A	; 10
+  86:	b1 07       	cpc	r27, r17
+  88:	d9 f7       	brne	.-10     	; 0x80 <__do_copy_data+0xc>
 
-0000007c <.do_clear_bss_loop>:
-  7c:	1d 92       	st	X+, r1
+0000008a <__do_clear_bss>:
+  8a:	21 e0       	ldi	r18, 0x01	; 1
+  8c:	aa e0       	ldi	r26, 0x0A	; 10
+  8e:	b1 e0       	ldi	r27, 0x01	; 1
+  90:	01 c0       	rjmp	.+2      	; 0x94 <.do_clear_bss_start>
 
-0000007e <.do_clear_bss_start>:
-  7e:	a4 30       	cpi	r26, 0x04	; 4
-  80:	b2 07       	cpc	r27, r18
-  82:	e1 f7       	brne	.-8      	; 0x7c <.do_clear_bss_loop>
-  84:	0e 94 94 00 	call	0x128	; 0x128 <main>
-  88:	0c 94 62 01 	jmp	0x2c4	; 0x2c4 <_exit>
+00000092 <.do_clear_bss_loop>:
+  92:	1d 92       	st	X+, r1
 
-0000008c <__bad_interrupt>:
-  8c:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+00000094 <.do_clear_bss_start>:
+  94:	a1 31       	cpi	r26, 0x11	; 17
+  96:	b2 07       	cpc	r27, r18
+  98:	e1 f7       	brne	.-8      	; 0x92 <.do_clear_bss_loop>
+  9a:	0e 94 cc 00 	call	0x198	; 0x198 <main>
+  9e:	0c 94 d4 01 	jmp	0x3a8	; 0x3a8 <_exit>
 
-00000090 <setup_pins>:
+000000a2 <__bad_interrupt>:
+  a2:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+000000a6 <setup_pins>:
 // ====================================================================
 // NON-Interrupt subroutines
 	void setup_pins(void) {
 		// D2 y D3 como entrada con pull-up
 		// D2 = PD2, D3 = PD3 (están en PORTD)
 		PORTD |= (1 << PD2) | (1 << PD3);   // Activa pull-ups
-  90:	8b b1       	in	r24, 0x0b	; 11
-  92:	8c 60       	ori	r24, 0x0C	; 12
-  94:	8b b9       	out	0x0b, r24	; 11
+  a6:	8b b1       	in	r24, 0x0b	; 11
+  a8:	8c 60       	ori	r24, 0x0C	; 12
+  aa:	8b b9       	out	0x0b, r24	; 11
 		DDRD &= ~((1 << PD2) | (1 << PD3)); // Entrada
-  96:	8a b1       	in	r24, 0x0a	; 10
-  98:	83 7f       	andi	r24, 0xF3	; 243
-  9a:	8a b9       	out	0x0a, r24	; 10
+  ac:	8a b1       	in	r24, 0x0a	; 10
+  ae:	83 7f       	andi	r24, 0xF3	; 243
+  b0:	8a b9       	out	0x0a, r24	; 10
 	
 		// PORTB bits 0-5 como salida
 		DDRB |= (1 << PB0) | (1 << PB1) | (1 << PB2) | (1 << PB3) | (1 << PB4) | (1 << PB5);
-  9c:	84 b1       	in	r24, 0x04	; 4
-  9e:	8f 63       	ori	r24, 0x3F	; 63
-  a0:	84 b9       	out	0x04, r24	; 4
+  b2:	84 b1       	in	r24, 0x04	; 4
+  b4:	8f 63       	ori	r24, 0x3F	; 63
+  b6:	84 b9       	out	0x04, r24	; 4
 	
 		// PORTD bits 4-7 como salida
 		DDRD |= (1 << PD4) | (1 << PD5) | (1 << PD6) | (1 << PD7);
-  a2:	8a b1       	in	r24, 0x0a	; 10
-  a4:	80 6f       	ori	r24, 0xF0	; 240
-  a6:	8a b9       	out	0x0a, r24	; 10
+  b8:	8a b1       	in	r24, 0x0a	; 10
+  ba:	80 6f       	ori	r24, 0xF0	; 240
+  bc:	8a b9       	out	0x0a, r24	; 10
 		
 		// PC0 a PC5 como salida (PORTC bits 0-5)
 		DDRC |= (1 << PC0) | (1 << PC1) | (1 << PC2) | (1 << PC3) | (1 << PC4) | (1 << PC5);
-  a8:	87 b1       	in	r24, 0x07	; 7
-  aa:	8f 63       	ori	r24, 0x3F	; 63
-  ac:	87 b9       	out	0x07, r24	; 7
-  ae:	08 95       	ret
+  be:	87 b1       	in	r24, 0x07	; 7
+  c0:	8f 63       	ori	r24, 0x3F	; 63
+  c2:	87 b9       	out	0x07, r24	; 7
+  c4:	08 95       	ret
 
-000000b0 <actualizar_leds>:
+000000c6 <actualizar_leds>:
 // PB0  - PB5, PD4, PD5 
 	
 void actualizar_leds(void)
 {
 	// PORTB bits 0-5 (6 LEDs )
 	PORTB = contador & 0x3F;  // Máscara 0x3F = 00111111 (bits 0-5)
-  b0:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
-  b4:	8f 73       	andi	r24, 0x3F	; 63
-  b6:	85 b9       	out	0x05, r24	; 5
+  c6:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+  ca:	8f 73       	andi	r24, 0x3F	; 63
+  cc:	85 b9       	out	0x05, r24	; 5
 	
 	// PORTD bits 4-5 (2 LEDs )
 	if(contador & (1 << 6)) {   // Bit 6
-  b8:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
-  bc:	86 ff       	sbrs	r24, 6
-  be:	04 c0       	rjmp	.+8      	; 0xc8 <actualizar_leds+0x18>
+  ce:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+  d2:	86 ff       	sbrs	r24, 6
+  d4:	04 c0       	rjmp	.+8      	; 0xde <actualizar_leds+0x18>
 		PORTD |= (1 << PD4);
-  c0:	8b b1       	in	r24, 0x0b	; 11
-  c2:	80 61       	ori	r24, 0x10	; 16
-  c4:	8b b9       	out	0x0b, r24	; 11
-  c6:	03 c0       	rjmp	.+6      	; 0xce <actualizar_leds+0x1e>
+  d6:	8b b1       	in	r24, 0x0b	; 11
+  d8:	80 61       	ori	r24, 0x10	; 16
+  da:	8b b9       	out	0x0b, r24	; 11
+  dc:	03 c0       	rjmp	.+6      	; 0xe4 <actualizar_leds+0x1e>
 		} else {
 		PORTD &= ~(1 << PD4);
-  c8:	8b b1       	in	r24, 0x0b	; 11
-  ca:	8f 7e       	andi	r24, 0xEF	; 239
-  cc:	8b b9       	out	0x0b, r24	; 11
+  de:	8b b1       	in	r24, 0x0b	; 11
+  e0:	8f 7e       	andi	r24, 0xEF	; 239
+  e2:	8b b9       	out	0x0b, r24	; 11
 	}
 	
 	if(contador & (1 << 7)) {   // Bit 7 (MSB)
-  ce:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
-  d2:	88 23       	and	r24, r24
-  d4:	24 f4       	brge	.+8      	; 0xde <actualizar_leds+0x2e>
+  e4:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+  e8:	88 23       	and	r24, r24
+  ea:	24 f4       	brge	.+8      	; 0xf4 <actualizar_leds+0x2e>
 		PORTD |= (1 << PD5);
-  d6:	8b b1       	in	r24, 0x0b	; 11
-  d8:	80 62       	ori	r24, 0x20	; 32
-  da:	8b b9       	out	0x0b, r24	; 11
-  dc:	08 95       	ret
+  ec:	8b b1       	in	r24, 0x0b	; 11
+  ee:	80 62       	ori	r24, 0x20	; 32
+  f0:	8b b9       	out	0x0b, r24	; 11
+  f2:	08 95       	ret
 		} else {
 		PORTD &= ~(1 << PD5);
-  de:	8b b1       	in	r24, 0x0b	; 11
-  e0:	8f 7d       	andi	r24, 0xDF	; 223
-  e2:	8b b9       	out	0x0b, r24	; 11
-  e4:	08 95       	ret
+  f4:	8b b1       	in	r24, 0x0b	; 11
+  f6:	8f 7d       	andi	r24, 0xDF	; 223
+  f8:	8b b9       	out	0x0b, r24	; 11
+  fa:	08 95       	ret
 
-000000e6 <setup_interrupciones>:
+000000fc <setup_interrupciones>:
 }
 
 void setup_interrupciones(void)
 {
 	// Configurar INT0 (PD2) para flanco de bajada
 	EICRA |= (1 << ISC01);     // Flanco de bajada
-  e6:	e9 e6       	ldi	r30, 0x69	; 105
-  e8:	f0 e0       	ldi	r31, 0x00	; 0
-  ea:	80 81       	ld	r24, Z
-  ec:	82 60       	ori	r24, 0x02	; 2
-  ee:	80 83       	st	Z, r24
+  fc:	e9 e6       	ldi	r30, 0x69	; 105
+  fe:	f0 e0       	ldi	r31, 0x00	; 0
+ 100:	80 81       	ld	r24, Z
+ 102:	82 60       	ori	r24, 0x02	; 2
+ 104:	80 83       	st	Z, r24
 	EICRA &= ~(1 << ISC00);
-  f0:	80 81       	ld	r24, Z
-  f2:	8e 7f       	andi	r24, 0xFE	; 254
-  f4:	80 83       	st	Z, r24
+ 106:	80 81       	ld	r24, Z
+ 108:	8e 7f       	andi	r24, 0xFE	; 254
+ 10a:	80 83       	st	Z, r24
 	
 	// Configurar INT1 (PD3) para flanco de bajada
 	EICRA |= (1 << ISC11);     // Flanco de bajada
-  f6:	80 81       	ld	r24, Z
-  f8:	88 60       	ori	r24, 0x08	; 8
-  fa:	80 83       	st	Z, r24
+ 10c:	80 81       	ld	r24, Z
+ 10e:	88 60       	ori	r24, 0x08	; 8
+ 110:	80 83       	st	Z, r24
 	EICRA &= ~(1 << ISC10);
-  fc:	80 81       	ld	r24, Z
-  fe:	8b 7f       	andi	r24, 0xFB	; 251
- 100:	80 83       	st	Z, r24
+ 112:	80 81       	ld	r24, Z
+ 114:	8b 7f       	andi	r24, 0xFB	; 251
+ 116:	80 83       	st	Z, r24
 	
 	// Habilitar INT0 e INT1
 	EIMSK |= (1 << INT0) | (1 << INT1);
- 102:	8d b3       	in	r24, 0x1d	; 29
- 104:	83 60       	ori	r24, 0x03	; 3
- 106:	8d bb       	out	0x1d, r24	; 29
+ 118:	8d b3       	in	r24, 0x1d	; 29
+ 11a:	83 60       	ori	r24, 0x03	; 3
+ 11c:	8d bb       	out	0x1d, r24	; 29
 	
 	// Habilitar interrupciones globales
 	sei();
- 108:	78 94       	sei
- 10a:	08 95       	ret
+ 11e:	78 94       	sei
+ 120:	08 95       	ret
 
-0000010c <setup_timer>:
+00000122 <setup_timer>:
 }
 // Configurar Timer0 para interrupción cada 10ms
 void setup_timer(void)
 {
 	// Timer0 en modo CTC
 	TCCR0A |= (1 << WGM01);
- 10c:	84 b5       	in	r24, 0x24	; 36
- 10e:	82 60       	ori	r24, 0x02	; 2
- 110:	84 bd       	out	0x24, r24	; 36
+ 122:	84 b5       	in	r24, 0x24	; 36
+ 124:	82 60       	ori	r24, 0x02	; 2
+ 126:	84 bd       	out	0x24, r24	; 36
 	// Prescaler 64 -> 16MHz/64 = 250kHz
 	TCCR0B |= (1 << CS01) | (1 << CS00);
- 112:	85 b5       	in	r24, 0x25	; 37
- 114:	83 60       	ori	r24, 0x03	; 3
- 116:	85 bd       	out	0x25, r24	; 37
+ 128:	85 b5       	in	r24, 0x25	; 37
+ 12a:	83 60       	ori	r24, 0x03	; 3
+ 12c:	85 bd       	out	0x25, r24	; 37
 	// OCR0A = 249 -> 250000/2500 = 100Hz (10ms)
 	OCR0A = 249;
- 118:	89 ef       	ldi	r24, 0xF9	; 249
- 11a:	87 bd       	out	0x27, r24	; 39
+ 12e:	89 ef       	ldi	r24, 0xF9	; 249
+ 130:	87 bd       	out	0x27, r24	; 39
 	// Habilitar interrupción por comparación
 	TIMSK0 |= (1 << OCIE0A);
- 11c:	ee e6       	ldi	r30, 0x6E	; 110
- 11e:	f0 e0       	ldi	r31, 0x00	; 0
- 120:	80 81       	ld	r24, Z
- 122:	82 60       	ori	r24, 0x02	; 2
- 124:	80 83       	st	Z, r24
- 126:	08 95       	ret
+ 132:	ee e6       	ldi	r30, 0x6E	; 110
+ 134:	f0 e0       	ldi	r31, 0x00	; 0
+ 136:	80 81       	ld	r24, Z
+ 138:	82 60       	ori	r24, 0x02	; 2
+ 13a:	80 83       	st	Z, r24
+ 13c:	08 95       	ret
 
-00000128 <main>:
+0000013e <setup_ADC6>:
+}
+// Configurar ADC6 (solo entrada analógica)
+void setup_ADC6(void)
+{
+	ADMUX = (1 << REFS0) | (1 << MUX2) | (1 << MUX1);
+ 13e:	86 e4       	ldi	r24, 0x46	; 70
+ 140:	80 93 7c 00 	sts	0x007C, r24	; 0x80007c <__TEXT_REGION_LENGTH__+0x7f807c>
+	// Habilitar ADC con prescaler 128
+	ADCSRA = (1 << ADEN) | (1 << ADPS2) | (1 << ADPS1) | (1 << ADPS0);
+ 144:	87 e8       	ldi	r24, 0x87	; 135
+ 146:	80 93 7a 00 	sts	0x007A, r24	; 0x80007a <__TEXT_REGION_LENGTH__+0x7f807a>
+ 14a:	08 95       	ret
+
+0000014c <leer_ADC6>:
+}
+// Leer ADC6
+uint16_t leer_ADC6(void)
+{
+	ADCSRA |= (1 << ADSC);
+ 14c:	ea e7       	ldi	r30, 0x7A	; 122
+ 14e:	f0 e0       	ldi	r31, 0x00	; 0
+ 150:	80 81       	ld	r24, Z
+ 152:	80 64       	ori	r24, 0x40	; 64
+ 154:	80 83       	st	Z, r24
+	while (ADCSRA & (1 << ADSC));
+ 156:	80 91 7a 00 	lds	r24, 0x007A	; 0x80007a <__TEXT_REGION_LENGTH__+0x7f807a>
+ 15a:	86 fd       	sbrc	r24, 6
+ 15c:	fc cf       	rjmp	.-8      	; 0x156 <leer_ADC6+0xa>
+	return ADC;
+ 15e:	80 91 78 00 	lds	r24, 0x0078	; 0x800078 <__TEXT_REGION_LENGTH__+0x7f8078>
+ 162:	90 91 79 00 	lds	r25, 0x0079	; 0x800079 <__TEXT_REGION_LENGTH__+0x7f8079>
+}
+ 166:	08 95       	ret
+
+00000168 <mostrar_display>:
+void mostrar_display(uint8_t digito)
+{
+	uint8_t patron;
+	
+	// Validar dígito (0-9)
+	if(digito > 9) {
+ 168:	8a 30       	cpi	r24, 0x0A	; 10
+ 16a:	08 f0       	brcs	.+2      	; 0x16e <mostrar_display+0x6>
+		digito = 0;
+ 16c:	80 e0       	ldi	r24, 0x00	; 0
+	}
+	
+	// Obtener patrón de segmentos
+	patron = segmentos[digito];
+ 16e:	e8 2f       	mov	r30, r24
+ 170:	f0 e0       	ldi	r31, 0x00	; 0
+ 172:	e0 50       	subi	r30, 0x00	; 0
+ 174:	ff 4f       	sbci	r31, 0xFF	; 255
+ 176:	20 81       	ld	r18, Z
+	
+	// Escribir en los pines
+	// PC0-PC5 para segmentos a-f (bits 0-5 del patrón)
+	PORTC = (PORTC & 0xC0) | (patron & 0x3F);  // Mantener bits 6-7 de PORTC
+ 178:	88 b1       	in	r24, 0x08	; 8
+ 17a:	80 7c       	andi	r24, 0xC0	; 192
+ 17c:	92 2f       	mov	r25, r18
+ 17e:	9f 73       	andi	r25, 0x3F	; 63
+ 180:	89 2b       	or	r24, r25
+ 182:	88 b9       	out	0x08, r24	; 8
+	
+	// PD6 para segmento g (bit 6 del patrón)
+	if(patron & (1 << 6)) {
+ 184:	26 ff       	sbrs	r18, 6
+ 186:	04 c0       	rjmp	.+8      	; 0x190 <mostrar_display+0x28>
+		PORTD |= (1 << PD6);
+ 188:	8b b1       	in	r24, 0x0b	; 11
+ 18a:	80 64       	ori	r24, 0x40	; 64
+ 18c:	8b b9       	out	0x0b, r24	; 11
+ 18e:	08 95       	ret
+		} else {
+		PORTD &= ~(1 << PD6);
+ 190:	8b b1       	in	r24, 0x0b	; 11
+ 192:	8f 7b       	andi	r24, 0xBF	; 191
+ 194:	8b b9       	out	0x0b, r24	; 11
+ 196:	08 95       	ret
+
+00000198 <main>:
 
 // ====================================================================
 // Main Function
 int main(void)
 {
 	setup_pins();
- 128:	0e 94 48 00 	call	0x90	; 0x90 <setup_pins>
-	setup_timer();           
- 12c:	0e 94 86 00 	call	0x10c	; 0x10c <setup_timer>
+ 198:	0e 94 53 00 	call	0xa6	; 0xa6 <setup_pins>
+	setup_timer();
+ 19c:	0e 94 91 00 	call	0x122	; 0x122 <setup_timer>
 	setup_interrupciones();
- 130:	0e 94 73 00 	call	0xe6	; 0xe6 <setup_interrupciones>
+ 1a0:	0e 94 7e 00 	call	0xfc	; 0xfc <setup_interrupciones>
+	setup_ADC6();
+ 1a4:	0e 94 9f 00 	call	0x13e	; 0x13e <setup_ADC6>
 	actualizar_leds();
- 134:	0e 94 58 00 	call	0xb0	; 0xb0 <actualizar_leds>
- 138:	ff cf       	rjmp	.-2      	; 0x138 <main+0x10>
-
-0000013a <__vector_1>:
+ 1a8:	0e 94 63 00 	call	0xc6	; 0xc6 <actualizar_leds>
 	
-// ====================================================================
-// Interrupt routines
-// Interrupción para PD2 (suma)
-ISR(INT0_vect)
-{
- 13a:	1f 92       	push	r1
- 13c:	0f 92       	push	r0
- 13e:	0f b6       	in	r0, 0x3f	; 63
- 140:	0f 92       	push	r0
- 142:	11 24       	eor	r1, r1
- 144:	2f 93       	push	r18
- 146:	3f 93       	push	r19
- 148:	4f 93       	push	r20
- 14a:	5f 93       	push	r21
- 14c:	6f 93       	push	r22
- 14e:	7f 93       	push	r23
- 150:	8f 93       	push	r24
- 152:	9f 93       	push	r25
- 154:	af 93       	push	r26
- 156:	bf 93       	push	r27
- 158:	ef 93       	push	r30
- 15a:	ff 93       	push	r31
+	while(1)
+	{
+		// Leer ADC6 (0-1023)
+		adc_valor = leer_ADC6();
+ 1ac:	0e 94 a6 00 	call	0x14c	; 0x14c <leer_ADC6>
+ 1b0:	90 93 0c 01 	sts	0x010C, r25	; 0x80010c <adc_valor+0x1>
+ 1b4:	80 93 0b 01 	sts	0x010B, r24	; 0x80010b <adc_valor>
+		
+		// Convertir a voltaje (0-5V) y mostrar un dígito (0-9)
+		// Voltaje = (adc_valor * 5.0) / 1023.0
+		// Mostramos solo la parte entera (0-5)
+		voltaje_mostrar = (adc_valor * 5) / 1023;  // 0 a 5
+ 1b8:	80 91 0b 01 	lds	r24, 0x010B	; 0x80010b <adc_valor>
+ 1bc:	90 91 0c 01 	lds	r25, 0x010C	; 0x80010c <adc_valor+0x1>
+ 1c0:	9c 01       	movw	r18, r24
+ 1c2:	22 0f       	add	r18, r18
+ 1c4:	33 1f       	adc	r19, r19
+ 1c6:	22 0f       	add	r18, r18
+ 1c8:	33 1f       	adc	r19, r19
+ 1ca:	82 0f       	add	r24, r18
+ 1cc:	93 1f       	adc	r25, r19
+ 1ce:	6f ef       	ldi	r22, 0xFF	; 255
+ 1d0:	73 e0       	ldi	r23, 0x03	; 3
+ 1d2:	0e 94 c0 01 	call	0x380	; 0x380 <__udivmodhi4>
+ 1d6:	60 93 0a 01 	sts	0x010A, r22	; 0x80010a <__data_end>
+		
+		// Mostrar en display 7 segmentos
+		mostrar_display(voltaje_mostrar);
+ 1da:	80 91 0a 01 	lds	r24, 0x010A	; 0x80010a <__data_end>
+ 1de:	0e 94 b4 00 	call	0x168	; 0x168 <mostrar_display>
 	#else
 		//round up by default
 		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
 	#endif
 
 	__builtin_avr_delay_cycles(__ticks_dc);
- 15c:	2f ef       	ldi	r18, 0xFF	; 255
- 15e:	80 e7       	ldi	r24, 0x70	; 112
- 160:	92 e0       	ldi	r25, 0x02	; 2
- 162:	21 50       	subi	r18, 0x01	; 1
- 164:	80 40       	sbci	r24, 0x00	; 0
- 166:	90 40       	sbci	r25, 0x00	; 0
- 168:	e1 f7       	brne	.-8      	; 0x162 <__vector_1+0x28>
- 16a:	00 c0       	rjmp	.+0      	; 0x16c <__vector_1+0x32>
- 16c:	00 00       	nop
+ 1e2:	2f ef       	ldi	r18, 0xFF	; 255
+ 1e4:	81 ee       	ldi	r24, 0xE1	; 225
+ 1e6:	94 e0       	ldi	r25, 0x04	; 4
+ 1e8:	21 50       	subi	r18, 0x01	; 1
+ 1ea:	80 40       	sbci	r24, 0x00	; 0
+ 1ec:	90 40       	sbci	r25, 0x00	; 0
+ 1ee:	e1 f7       	brne	.-8      	; 0x1e8 <main+0x50>
+ 1f0:	00 c0       	rjmp	.+0      	; 0x1f2 <main+0x5a>
+ 1f2:	00 00       	nop
+ 1f4:	db cf       	rjmp	.-74     	; 0x1ac <main+0x14>
+
+000001f6 <__vector_1>:
+	
+// ====================================================================
+// Interrupt routines
+// Interrupción para PD2 (suma)
+ISR(INT0_vect)
+{
+ 1f6:	1f 92       	push	r1
+ 1f8:	0f 92       	push	r0
+ 1fa:	0f b6       	in	r0, 0x3f	; 63
+ 1fc:	0f 92       	push	r0
+ 1fe:	11 24       	eor	r1, r1
+ 200:	2f 93       	push	r18
+ 202:	3f 93       	push	r19
+ 204:	4f 93       	push	r20
+ 206:	5f 93       	push	r21
+ 208:	6f 93       	push	r22
+ 20a:	7f 93       	push	r23
+ 20c:	8f 93       	push	r24
+ 20e:	9f 93       	push	r25
+ 210:	af 93       	push	r26
+ 212:	bf 93       	push	r27
+ 214:	ef 93       	push	r30
+ 216:	ff 93       	push	r31
+ 218:	2f ef       	ldi	r18, 0xFF	; 255
+ 21a:	80 e7       	ldi	r24, 0x70	; 112
+ 21c:	92 e0       	ldi	r25, 0x02	; 2
+ 21e:	21 50       	subi	r18, 0x01	; 1
+ 220:	80 40       	sbci	r24, 0x00	; 0
+ 222:	90 40       	sbci	r25, 0x00	; 0
+ 224:	e1 f7       	brne	.-8      	; 0x21e <__vector_1+0x28>
+ 226:	00 c0       	rjmp	.+0      	; 0x228 <__vector_1+0x32>
+ 228:	00 00       	nop
 	_delay_ms(50);  // Delay al inicio, no al final
 	if(!(PIND & (1 << PD2))) {  // Verificar que sigue presionado
- 16e:	4a 99       	sbic	0x09, 2	; 9
- 170:	09 c0       	rjmp	.+18     	; 0x184 <__vector_1+0x4a>
+ 22a:	4a 99       	sbic	0x09, 2	; 9
+ 22c:	09 c0       	rjmp	.+18     	; 0x240 <__vector_1+0x4a>
 		contador++;
- 172:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
- 176:	8f 5f       	subi	r24, 0xFF	; 255
- 178:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <contador>
+ 22e:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+ 232:	8f 5f       	subi	r24, 0xFF	; 255
+ 234:	80 93 10 01 	sts	0x0110, r24	; 0x800110 <contador>
 		if(contador > 255) contador = 0;
- 17c:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
+ 238:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
 		actualizar_leds();
- 180:	0e 94 58 00 	call	0xb0	; 0xb0 <actualizar_leds>
+ 23c:	0e 94 63 00 	call	0xc6	; 0xc6 <actualizar_leds>
 	}
 }
- 184:	ff 91       	pop	r31
- 186:	ef 91       	pop	r30
- 188:	bf 91       	pop	r27
- 18a:	af 91       	pop	r26
- 18c:	9f 91       	pop	r25
- 18e:	8f 91       	pop	r24
- 190:	7f 91       	pop	r23
- 192:	6f 91       	pop	r22
- 194:	5f 91       	pop	r21
- 196:	4f 91       	pop	r20
- 198:	3f 91       	pop	r19
- 19a:	2f 91       	pop	r18
- 19c:	0f 90       	pop	r0
- 19e:	0f be       	out	0x3f, r0	; 63
- 1a0:	0f 90       	pop	r0
- 1a2:	1f 90       	pop	r1
- 1a4:	18 95       	reti
+ 240:	ff 91       	pop	r31
+ 242:	ef 91       	pop	r30
+ 244:	bf 91       	pop	r27
+ 246:	af 91       	pop	r26
+ 248:	9f 91       	pop	r25
+ 24a:	8f 91       	pop	r24
+ 24c:	7f 91       	pop	r23
+ 24e:	6f 91       	pop	r22
+ 250:	5f 91       	pop	r21
+ 252:	4f 91       	pop	r20
+ 254:	3f 91       	pop	r19
+ 256:	2f 91       	pop	r18
+ 258:	0f 90       	pop	r0
+ 25a:	0f be       	out	0x3f, r0	; 63
+ 25c:	0f 90       	pop	r0
+ 25e:	1f 90       	pop	r1
+ 260:	18 95       	reti
 
-000001a6 <__vector_2>:
+00000262 <__vector_2>:
 // Interrupción para PD3 (resta)
 ISR(INT1_vect)
 {
- 1a6:	1f 92       	push	r1
- 1a8:	0f 92       	push	r0
- 1aa:	0f b6       	in	r0, 0x3f	; 63
- 1ac:	0f 92       	push	r0
- 1ae:	11 24       	eor	r1, r1
- 1b0:	2f 93       	push	r18
- 1b2:	3f 93       	push	r19
- 1b4:	4f 93       	push	r20
- 1b6:	5f 93       	push	r21
- 1b8:	6f 93       	push	r22
- 1ba:	7f 93       	push	r23
- 1bc:	8f 93       	push	r24
- 1be:	9f 93       	push	r25
- 1c0:	af 93       	push	r26
- 1c2:	bf 93       	push	r27
- 1c4:	ef 93       	push	r30
- 1c6:	ff 93       	push	r31
- 1c8:	2f ef       	ldi	r18, 0xFF	; 255
- 1ca:	80 e7       	ldi	r24, 0x70	; 112
- 1cc:	92 e0       	ldi	r25, 0x02	; 2
- 1ce:	21 50       	subi	r18, 0x01	; 1
- 1d0:	80 40       	sbci	r24, 0x00	; 0
- 1d2:	90 40       	sbci	r25, 0x00	; 0
- 1d4:	e1 f7       	brne	.-8      	; 0x1ce <__vector_2+0x28>
- 1d6:	00 c0       	rjmp	.+0      	; 0x1d8 <__vector_2+0x32>
- 1d8:	00 00       	nop
+ 262:	1f 92       	push	r1
+ 264:	0f 92       	push	r0
+ 266:	0f b6       	in	r0, 0x3f	; 63
+ 268:	0f 92       	push	r0
+ 26a:	11 24       	eor	r1, r1
+ 26c:	2f 93       	push	r18
+ 26e:	3f 93       	push	r19
+ 270:	4f 93       	push	r20
+ 272:	5f 93       	push	r21
+ 274:	6f 93       	push	r22
+ 276:	7f 93       	push	r23
+ 278:	8f 93       	push	r24
+ 27a:	9f 93       	push	r25
+ 27c:	af 93       	push	r26
+ 27e:	bf 93       	push	r27
+ 280:	ef 93       	push	r30
+ 282:	ff 93       	push	r31
+ 284:	2f ef       	ldi	r18, 0xFF	; 255
+ 286:	80 e7       	ldi	r24, 0x70	; 112
+ 288:	92 e0       	ldi	r25, 0x02	; 2
+ 28a:	21 50       	subi	r18, 0x01	; 1
+ 28c:	80 40       	sbci	r24, 0x00	; 0
+ 28e:	90 40       	sbci	r25, 0x00	; 0
+ 290:	e1 f7       	brne	.-8      	; 0x28a <__vector_2+0x28>
+ 292:	00 c0       	rjmp	.+0      	; 0x294 <__vector_2+0x32>
+ 294:	00 00       	nop
 	_delay_ms(50);
 	if(!(PIND & (1 << PD3))) {
- 1da:	4b 99       	sbic	0x09, 3	; 9
- 1dc:	0f c0       	rjmp	.+30     	; 0x1fc <__vector_2+0x56>
+ 296:	4b 99       	sbic	0x09, 3	; 9
+ 298:	0f c0       	rjmp	.+30     	; 0x2b8 <__vector_2+0x56>
 		if(contador > 0) contador--;
- 1de:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
- 1e2:	88 23       	and	r24, r24
- 1e4:	31 f0       	breq	.+12     	; 0x1f2 <__vector_2+0x4c>
- 1e6:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
- 1ea:	81 50       	subi	r24, 0x01	; 1
- 1ec:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <contador>
- 1f0:	03 c0       	rjmp	.+6      	; 0x1f8 <__vector_2+0x52>
+ 29a:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+ 29e:	88 23       	and	r24, r24
+ 2a0:	31 f0       	breq	.+12     	; 0x2ae <__vector_2+0x4c>
+ 2a2:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+ 2a6:	81 50       	subi	r24, 0x01	; 1
+ 2a8:	80 93 10 01 	sts	0x0110, r24	; 0x800110 <contador>
+ 2ac:	03 c0       	rjmp	.+6      	; 0x2b4 <__vector_2+0x52>
 		else contador = 255;
- 1f2:	8f ef       	ldi	r24, 0xFF	; 255
- 1f4:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <contador>
+ 2ae:	8f ef       	ldi	r24, 0xFF	; 255
+ 2b0:	80 93 10 01 	sts	0x0110, r24	; 0x800110 <contador>
 		actualizar_leds();
- 1f8:	0e 94 58 00 	call	0xb0	; 0xb0 <actualizar_leds>
+ 2b4:	0e 94 63 00 	call	0xc6	; 0xc6 <actualizar_leds>
 	}
 }
- 1fc:	ff 91       	pop	r31
- 1fe:	ef 91       	pop	r30
- 200:	bf 91       	pop	r27
- 202:	af 91       	pop	r26
- 204:	9f 91       	pop	r25
- 206:	8f 91       	pop	r24
- 208:	7f 91       	pop	r23
- 20a:	6f 91       	pop	r22
- 20c:	5f 91       	pop	r21
- 20e:	4f 91       	pop	r20
- 210:	3f 91       	pop	r19
- 212:	2f 91       	pop	r18
- 214:	0f 90       	pop	r0
- 216:	0f be       	out	0x3f, r0	; 63
- 218:	0f 90       	pop	r0
- 21a:	1f 90       	pop	r1
- 21c:	18 95       	reti
+ 2b8:	ff 91       	pop	r31
+ 2ba:	ef 91       	pop	r30
+ 2bc:	bf 91       	pop	r27
+ 2be:	af 91       	pop	r26
+ 2c0:	9f 91       	pop	r25
+ 2c2:	8f 91       	pop	r24
+ 2c4:	7f 91       	pop	r23
+ 2c6:	6f 91       	pop	r22
+ 2c8:	5f 91       	pop	r21
+ 2ca:	4f 91       	pop	r20
+ 2cc:	3f 91       	pop	r19
+ 2ce:	2f 91       	pop	r18
+ 2d0:	0f 90       	pop	r0
+ 2d2:	0f be       	out	0x3f, r0	; 63
+ 2d4:	0f 90       	pop	r0
+ 2d6:	1f 90       	pop	r1
+ 2d8:	18 95       	reti
 
-0000021e <__vector_14>:
+000002da <__vector_14>:
 // Timer0 para anti-rebote (cada 10ms)	
 	ISR(TIMER0_COMPA_vect)
 	{
- 21e:	1f 92       	push	r1
- 220:	0f 92       	push	r0
- 222:	0f b6       	in	r0, 0x3f	; 63
- 224:	0f 92       	push	r0
- 226:	11 24       	eor	r1, r1
- 228:	2f 93       	push	r18
- 22a:	3f 93       	push	r19
- 22c:	4f 93       	push	r20
- 22e:	5f 93       	push	r21
- 230:	6f 93       	push	r22
- 232:	7f 93       	push	r23
- 234:	8f 93       	push	r24
- 236:	9f 93       	push	r25
- 238:	af 93       	push	r26
- 23a:	bf 93       	push	r27
- 23c:	ef 93       	push	r30
- 23e:	ff 93       	push	r31
+ 2da:	1f 92       	push	r1
+ 2dc:	0f 92       	push	r0
+ 2de:	0f b6       	in	r0, 0x3f	; 63
+ 2e0:	0f 92       	push	r0
+ 2e2:	11 24       	eor	r1, r1
+ 2e4:	2f 93       	push	r18
+ 2e6:	3f 93       	push	r19
+ 2e8:	4f 93       	push	r20
+ 2ea:	5f 93       	push	r21
+ 2ec:	6f 93       	push	r22
+ 2ee:	7f 93       	push	r23
+ 2f0:	8f 93       	push	r24
+ 2f2:	9f 93       	push	r25
+ 2f4:	af 93       	push	r26
+ 2f6:	bf 93       	push	r27
+ 2f8:	ef 93       	push	r30
+ 2fa:	ff 93       	push	r31
 		temporizador++;
- 240:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
- 244:	8f 5f       	subi	r24, 0xFF	; 255
- 246:	80 93 00 01 	sts	0x0100, r24	; 0x800100 <__DATA_REGION_ORIGIN__>
+ 2fc:	80 91 0d 01 	lds	r24, 0x010D	; 0x80010d <temporizador>
+ 300:	8f 5f       	subi	r24, 0xFF	; 255
+ 302:	80 93 0d 01 	sts	0x010D, r24	; 0x80010d <temporizador>
 		
 		// Procesar suma con anti-rebote
 		if(flag_suma && temporizador >= 5) {  // 50ms (5 * 10ms)
- 24a:	80 91 02 01 	lds	r24, 0x0102	; 0x800102 <flag_suma>
- 24e:	88 23       	and	r24, r24
- 250:	79 f0       	breq	.+30     	; 0x270 <__vector_14+0x52>
- 252:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
- 256:	85 30       	cpi	r24, 0x05	; 5
- 258:	58 f0       	brcs	.+22     	; 0x270 <__vector_14+0x52>
+ 306:	80 91 0f 01 	lds	r24, 0x010F	; 0x80010f <flag_suma>
+ 30a:	88 23       	and	r24, r24
+ 30c:	79 f0       	breq	.+30     	; 0x32c <__vector_14+0x52>
+ 30e:	80 91 0d 01 	lds	r24, 0x010D	; 0x80010d <temporizador>
+ 312:	85 30       	cpi	r24, 0x05	; 5
+ 314:	58 f0       	brcs	.+22     	; 0x32c <__vector_14+0x52>
 			contador++;
- 25a:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
- 25e:	8f 5f       	subi	r24, 0xFF	; 255
- 260:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <contador>
+ 316:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+ 31a:	8f 5f       	subi	r24, 0xFF	; 255
+ 31c:	80 93 10 01 	sts	0x0110, r24	; 0x800110 <contador>
 			if(contador > 255) contador = 0;
- 264:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
+ 320:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
 			actualizar_leds();
- 268:	0e 94 58 00 	call	0xb0	; 0xb0 <actualizar_leds>
+ 324:	0e 94 63 00 	call	0xc6	; 0xc6 <actualizar_leds>
 			flag_suma = 0;
- 26c:	10 92 02 01 	sts	0x0102, r1	; 0x800102 <flag_suma>
+ 328:	10 92 0f 01 	sts	0x010F, r1	; 0x80010f <flag_suma>
 		}
 		
 		// Procesar resta con anti-rebote
 		if(flag_resta && temporizador >= 5) {  // 50ms (5 * 10ms)
- 270:	80 91 01 01 	lds	r24, 0x0101	; 0x800101 <flag_resta>
- 274:	88 23       	and	r24, r24
- 276:	a9 f0       	breq	.+42     	; 0x2a2 <__vector_14+0x84>
- 278:	80 91 00 01 	lds	r24, 0x0100	; 0x800100 <__DATA_REGION_ORIGIN__>
- 27c:	85 30       	cpi	r24, 0x05	; 5
- 27e:	88 f0       	brcs	.+34     	; 0x2a2 <__vector_14+0x84>
+ 32c:	80 91 0e 01 	lds	r24, 0x010E	; 0x80010e <flag_resta>
+ 330:	88 23       	and	r24, r24
+ 332:	a9 f0       	breq	.+42     	; 0x35e <__vector_14+0x84>
+ 334:	80 91 0d 01 	lds	r24, 0x010D	; 0x80010d <temporizador>
+ 338:	85 30       	cpi	r24, 0x05	; 5
+ 33a:	88 f0       	brcs	.+34     	; 0x35e <__vector_14+0x84>
 			if(contador > 0) {
- 280:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
- 284:	88 23       	and	r24, r24
- 286:	31 f0       	breq	.+12     	; 0x294 <__vector_14+0x76>
+ 33c:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+ 340:	88 23       	and	r24, r24
+ 342:	31 f0       	breq	.+12     	; 0x350 <__vector_14+0x76>
 				contador--;
- 288:	80 91 03 01 	lds	r24, 0x0103	; 0x800103 <contador>
- 28c:	81 50       	subi	r24, 0x01	; 1
- 28e:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <contador>
- 292:	03 c0       	rjmp	.+6      	; 0x29a <__vector_14+0x7c>
+ 344:	80 91 10 01 	lds	r24, 0x0110	; 0x800110 <contador>
+ 348:	81 50       	subi	r24, 0x01	; 1
+ 34a:	80 93 10 01 	sts	0x0110, r24	; 0x800110 <contador>
+ 34e:	03 c0       	rjmp	.+6      	; 0x356 <__vector_14+0x7c>
 				} else {
 				contador = 255;
- 294:	8f ef       	ldi	r24, 0xFF	; 255
- 296:	80 93 03 01 	sts	0x0103, r24	; 0x800103 <contador>
+ 350:	8f ef       	ldi	r24, 0xFF	; 255
+ 352:	80 93 10 01 	sts	0x0110, r24	; 0x800110 <contador>
 			}
 			actualizar_leds();
- 29a:	0e 94 58 00 	call	0xb0	; 0xb0 <actualizar_leds>
+ 356:	0e 94 63 00 	call	0xc6	; 0xc6 <actualizar_leds>
 			flag_resta = 0;
- 29e:	10 92 01 01 	sts	0x0101, r1	; 0x800101 <flag_resta>
+ 35a:	10 92 0e 01 	sts	0x010E, r1	; 0x80010e <flag_resta>
 		}
- 2a2:	ff 91       	pop	r31
- 2a4:	ef 91       	pop	r30
- 2a6:	bf 91       	pop	r27
- 2a8:	af 91       	pop	r26
- 2aa:	9f 91       	pop	r25
- 2ac:	8f 91       	pop	r24
- 2ae:	7f 91       	pop	r23
- 2b0:	6f 91       	pop	r22
- 2b2:	5f 91       	pop	r21
- 2b4:	4f 91       	pop	r20
- 2b6:	3f 91       	pop	r19
- 2b8:	2f 91       	pop	r18
- 2ba:	0f 90       	pop	r0
- 2bc:	0f be       	out	0x3f, r0	; 63
- 2be:	0f 90       	pop	r0
- 2c0:	1f 90       	pop	r1
- 2c2:	18 95       	reti
+ 35e:	ff 91       	pop	r31
+ 360:	ef 91       	pop	r30
+ 362:	bf 91       	pop	r27
+ 364:	af 91       	pop	r26
+ 366:	9f 91       	pop	r25
+ 368:	8f 91       	pop	r24
+ 36a:	7f 91       	pop	r23
+ 36c:	6f 91       	pop	r22
+ 36e:	5f 91       	pop	r21
+ 370:	4f 91       	pop	r20
+ 372:	3f 91       	pop	r19
+ 374:	2f 91       	pop	r18
+ 376:	0f 90       	pop	r0
+ 378:	0f be       	out	0x3f, r0	; 63
+ 37a:	0f 90       	pop	r0
+ 37c:	1f 90       	pop	r1
+ 37e:	18 95       	reti
 
-000002c4 <_exit>:
- 2c4:	f8 94       	cli
+00000380 <__udivmodhi4>:
+ 380:	aa 1b       	sub	r26, r26
+ 382:	bb 1b       	sub	r27, r27
+ 384:	51 e1       	ldi	r21, 0x11	; 17
+ 386:	07 c0       	rjmp	.+14     	; 0x396 <__udivmodhi4_ep>
 
-000002c6 <__stop_program>:
- 2c6:	ff cf       	rjmp	.-2      	; 0x2c6 <__stop_program>
+00000388 <__udivmodhi4_loop>:
+ 388:	aa 1f       	adc	r26, r26
+ 38a:	bb 1f       	adc	r27, r27
+ 38c:	a6 17       	cp	r26, r22
+ 38e:	b7 07       	cpc	r27, r23
+ 390:	10 f0       	brcs	.+4      	; 0x396 <__udivmodhi4_ep>
+ 392:	a6 1b       	sub	r26, r22
+ 394:	b7 0b       	sbc	r27, r23
+
+00000396 <__udivmodhi4_ep>:
+ 396:	88 1f       	adc	r24, r24
+ 398:	99 1f       	adc	r25, r25
+ 39a:	5a 95       	dec	r21
+ 39c:	a9 f7       	brne	.-22     	; 0x388 <__udivmodhi4_loop>
+ 39e:	80 95       	com	r24
+ 3a0:	90 95       	com	r25
+ 3a2:	bc 01       	movw	r22, r24
+ 3a4:	cd 01       	movw	r24, r26
+ 3a6:	08 95       	ret
+
+000003a8 <_exit>:
+ 3a8:	f8 94       	cli
+
+000003aa <__stop_program>:
+ 3aa:	ff cf       	rjmp	.-2      	; 0x3aa <__stop_program>

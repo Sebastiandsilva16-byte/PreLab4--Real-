@@ -17,7 +17,23 @@
 // Variables para anti-rebote
 	volatile uint8_t flag_suma = 0;
 	volatile uint8_t flag_resta = 0;
-	volatile uint8_t temporizador = 0;
+	volatile uint8_t temporizador = 0;	
+// Variables para ADC y voltaje
+	volatile uint16_t adc_valor = 0;
+	volatile uint8_t voltaje_mostrar = 0; 
+//Tabla
+	const uint8_t segmentos[] = {
+		0b01011111, // 0: a,b,c,d,e,f
+		0b00000110, // 1: b,c
+		0b00111011, // 2: a,b,d,e,g
+		0b00101111, // 3: a,b,c,d,g
+		0b01100110, // 4: b,c,f,g
+		0b01101101, // 5: a,c,d,f,g
+		0b01111101, // 6: a,c,d,e,f,g
+		0b00000111, // 7: a,b,c
+		0b01111111, // 8: a,b,c,d,e,f,g
+		0b01101111  // 9: a,b,c,d,f,g
+	};
 
 // ====================================================================
 // Function prototypes
@@ -25,19 +41,33 @@ void setup_pins(void);
 void actualizar_leds(void);
 void setup_interrupciones(void);
 void setup_timer(void);
+void setup_ADC6(void);           
+uint16_t leer_ADC6(void);      
+void mostrar_display(uint8_t digito);  
 
 // ====================================================================
 // Main Function
 int main(void)
 {
 	setup_pins();
-	setup_timer();           
+	setup_timer();
 	setup_interrupciones();
+	setup_ADC6();
 	actualizar_leds();
 	
 	while(1)
 	{
-		// Bucle principal vacío
+		// Leer ADC6 (0-1023)
+		adc_valor = leer_ADC6();
+		
+		// Convertir a voltaje (0-5V) y mostrar un dígito (0-9)
+		// Voltaje = (adc_valor * 5.0) / 1023.0
+		// Mostramos solo la parte entera (0-5)
+		voltaje_mostrar = (adc_valor * 5) / 1023;  // 0 a 5
+		
+		// Mostrar en display 7 segmentos
+		mostrar_display(voltaje_mostrar);
+		_delay_ms(100);  // Actualizar cada 100ms
 	}
 }
 // ====================================================================
@@ -106,6 +136,44 @@ void setup_timer(void)
 	OCR0A = 249;
 	// Habilitar interrupción por comparación
 	TIMSK0 |= (1 << OCIE0A);
+}
+// Configurar ADC6 (solo entrada analógica)
+void setup_ADC6(void)
+{
+	ADMUX = (1 << REFS0) | (1 << MUX2) | (1 << MUX1);
+	// Habilitar ADC con prescaler 128
+	ADCSRA = (1 << ADEN) | (1 << ADPS2) | (1 << ADPS1) | (1 << ADPS0);
+}
+// Leer ADC6
+uint16_t leer_ADC6(void)
+{
+	ADCSRA |= (1 << ADSC);
+	while (ADCSRA & (1 << ADSC));
+	return ADC;
+}
+// mostra el display
+void mostrar_display(uint8_t digito)
+{
+	uint8_t patron;
+	
+	// Validar dígito (0-9)
+	if(digito > 9) {
+		digito = 0;
+	}
+	
+	// Obtener patrón de segmentos
+	patron = segmentos[digito];
+	
+	// Escribir en los pines
+	// PC0-PC5 para segmentos a-f (bits 0-5 del patrón)
+	PORTC = (PORTC & 0xC0) | (patron & 0x3F);  // Mantener bits 6-7 de PORTC
+	
+	// PD6 para segmento g (bit 6 del patrón)
+	if(patron & (1 << 6)) {
+		PORTD |= (1 << PD6);
+		} else {
+		PORTD &= ~(1 << PD6);
+	}
 }
 	
 	
